@@ -2,7 +2,7 @@
 Content Structure
 
 Site Map:
-
+![](https://github.com/JC-28/Cari/blob/main/wiki_imgs/image1.png)
 
 Content type:
 Text: the website supports plain text.
