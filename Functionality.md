@@ -24,5 +24,4 @@ Cannot create or edit posts or pages.
 Cannot manage users or change site settings.
 
 
-### Search: 
 
