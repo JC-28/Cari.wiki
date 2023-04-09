@@ -1,4 +1,5 @@
 ### Queries:
+1. Query: Get all posts and custom posts to display on homepage.This query uses WP_Query to retrieve all posts and custom posts that are published. The post_type argument specifies an array of post types to retrieve. The post_status argument is set to publish to retrieve only published posts, and posts_per_page is set to 12 to retrieve all posts with pagination. 
 
 ### User Roles:
 1. Jediah - Administrator:
