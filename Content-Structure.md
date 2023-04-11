@@ -2,7 +2,7 @@
 Content Structure
 
 Site Map:
-![](https://github.com/JC-28/Cari/blob/main/wiki_imgs/image1.png)
+![](https://github.com/JC-28/Cari/blob/main/wiki_imgs/Beige%20Cafe%20Site%20Map%20Chart.png)
 
 Content type:
 Text: the website supports plain text.
