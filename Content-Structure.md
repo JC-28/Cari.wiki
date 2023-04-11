@@ -16,6 +16,7 @@ Home page:
 
 Individual post: 
 ![](https://github.com/JC-28/Cari/blob/main/wiki_imgs/project%202.PNG)
+
 Footer of page:
 
 ![](https://github.com/JC-28/Cari/blob/main/wiki_imgs/projecct%203.PNG)
